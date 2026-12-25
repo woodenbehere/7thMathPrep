@@ -1,0 +1,165 @@
+/* Lessons: explanations, fractions, tables, tabs, answer choices, hints */
+.learn p,
+.learn li {
+  font-size: 17px;
+  line-height: 1.55;
+}
+.rule {
+  background: #fff3e8;
+  border-left: 5px solid var(--accent);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 800;
+}
+.ex {
+  background: #eef7f6;
+  border-left: 5px solid var(--teal);
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.fr {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 0.85em;
+  line-height: 1.1;
+  margin: 0 2px;
+}
+.fr > span:first-child {
+  border-bottom: 2px solid currentColor;
+  padding: 0 3px;
+}
+.fr > span {
+  padding: 0 3px;
+}
+.big {
+  font-size: 30px;
+  font-weight: 900;
+  display: inline-block;
+  margin-top: 8px;
+}
+table.dt {
+  border-collapse: collapse;
+  margin: 10px auto;
+  font-size: 18px;
+  background: #fff;
+}
+table.dt th,
+table.dt td {
+  border: 2px solid var(--ink);
+  padding: 6px 12px;
+  text-align: center;
+}
+table.dt th {
+  background: #eef1f8;
+}
+.tabs {
+  display: flex;
+  background: #eef1f8;
+  border-radius: 14px;
+  padding: 4px;
+  margin-bottom: 12px;
+}
+.tabs button {
+  flex: 1;
+  border: 0;
+  background: none;
+  padding: 10px;
+  font: inherit;
+  font-weight: 800;
+  border-radius: 11px;
+  color: var(--ink2);
+  cursor: pointer;
+}
+.tabs button.on {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+.choices {
+  display: grid;
+  gap: 10px;
+}
+.choice {
+  text-align: left;
+  border: 2px solid var(--line);
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+.choice.sel {
+  border-color: var(--ink);
+  background: #eef1f8;
+}
+.choice.right {
+  border-color: var(--green);
+  background: #e9f8ef;
+}
+.choice.wrong {
+  border-color: var(--red);
+  background: #fdecec;
+}
+.hintbox {
+  background: #fffbe6;
+  border: 1px dashed var(--yellow);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-top: 10px;
+  font-size: 16px;
+}
+.solbox {
+  background: #eef7f6;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.lesson-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+.lesson-row:last-child {
+  border-bottom: 0;
+}
+.lesson-row .st {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  background: #eef1f8;
+  flex: none;
+}
+.lesson-row .st.pass {
+  background: var(--green);
+  color: #fff;
+}
+.lesson-row .st.lock {
+  background: #f1f1f1;
+}
+.lesson-row.locked {
+  opacity: 0.55;
+}
+.badge {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 99px;
+  background: #eef1f8;
+  color: var(--ink2);
+}

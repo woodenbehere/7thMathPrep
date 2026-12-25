@@ -1,0 +1,45 @@
+/* Bottom tab bar and the Parden Web Apps footer */
+nav.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-top: 2px solid var(--line);
+  display: flex;
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  z-index: 6;
+}
+nav.tabbar button {
+  flex: 1;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  cursor: pointer;
+}
+nav.tabbar button i {
+  font-style: normal;
+  font-size: 22px;
+}
+nav.tabbar button.on {
+  color: var(--accent);
+}
+footer.pwa {
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink2);
+  padding: 20px 10px 8px;
+}
+footer.pwa a {
+  color: var(--ink);
+  font-weight: 800;
+}

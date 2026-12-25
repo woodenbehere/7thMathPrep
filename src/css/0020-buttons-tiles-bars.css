@@ -1,0 +1,102 @@
+/* Buttons, tiles, progress bars and chips */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 0;
+  border-radius: 14px;
+  padding: 13px 18px;
+  font: inherit;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+  background: var(--ink);
+  color: #fff;
+  box-shadow: 0 3px 0 #0e1630;
+  transition: transform 0.05s;
+}
+.btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #0e1630;
+}
+.btn.alt {
+  background: var(--accent);
+  box-shadow: 0 3px 0 #c4560b;
+}
+.btn.teal {
+  background: var(--teal);
+  box-shadow: 0 3px 0 #0b6f69;
+}
+.btn.ghost {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 3px 0 var(--line);
+  border: 1px solid var(--line);
+}
+.btn.block {
+  width: 100%;
+}
+.btn:disabled {
+  opacity: 0.45;
+}
+.tile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+}
+.tile .ic {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  background: #eef1f8;
+  flex: none;
+}
+.tile .t {
+  font-weight: 800;
+}
+.tile .chev {
+  color: var(--ink2);
+  font-size: 20px;
+}
+.bar {
+  height: 10px;
+  background: #eef1f8;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.bar > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--teal), var(--green));
+  border-radius: 99px;
+  transition: width 0.3s;
+}
+.bar.orange > i {
+  background: linear-gradient(90deg, var(--accent2), var(--accent));
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  border: 2px solid var(--line);
+  background: var(--card);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  color: var(--ink);
+  min-width: 44px;
+}
+.chip.on {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}

@@ -1,0 +1,11 @@
+{
+  "math": "Random numbers, fractions, formatting, problem builders, and checking a typed answer",
+  "curriculum": "The lessons: 5 sixth-grade review units and 6 seventh-grade units, each lesson with its explanation and problem generator",
+  "core": "Setup, saved progress, the daily streak, and moving between screens",
+  "facts": "Math-fact practice: the spaced-repetition engine, flash cards, times tables, speed round and drills",
+  "lessons": "Lesson progress and unlocking, the lesson screens, the problem runner and the mixed review",
+  "progress": "Achievements and the progress screen",
+  "ui": "Toasts, confetti, timers and the on-screen number keypad",
+  "home": "The home screen",
+  "app": "Settings, backup and start-up"
+}
