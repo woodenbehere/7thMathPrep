@@ -18,6 +18,6 @@ See [[settings-backup-offline|Settings, backups and working offline]].
 
 - Anything but a GET, or anything from another site, passes straight through.
 - Anything under `compendium/` is left alone: this book has its own service worker, and without this line the app's would answer for the book's pages.
-- Everything else, **the page included**, is "stale while revalidate": the saved copy is returned at once if there is one, while a fresh copy is fetched and saved for next time. With no saved copy, the network answers; with no network either, the saved `index.html`.
-
-That makes the app open instantly and work offline. The cost is that after an update, the **first** launch still shows the old version and the new one appears on the next launch. See [Optimizations & corrections](#/issues).
+- **`keep`** saves a good response in the cache for later.
+- **The page** (a navigation) is **network first**: fetched fresh and saved, so a new version shows on the first launch after it's published. Only with no network is the saved copy used (or the saved `index.html`), which is what makes the app work offline.
+- **Everything else** (icons, the manifest) is "stale while revalidate": the saved copy is returned at once, and a fresh copy is fetched and saved for next time.

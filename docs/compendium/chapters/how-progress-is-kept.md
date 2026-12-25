@@ -18,6 +18,8 @@ Everything a student does lives in one object, [[S]], saved in the browser's sto
 | `reviews` | `[{ date, right: 14, n: 15, pct: 93 }, …]` | Mixed Review | review history, Test Ready |
 | `drills`, `speedBest` | best scores | drills, Speed Round | Facts tab, Lightning |
 | `ach` | `"t1": "2026-12-06"` | [[checkAch]] | Progress screen |
+| `lastUnit` | `"g7c"` | opening a lesson | Up next |
+| `lastBackup`, `backupSnooze` | day keys | Export, the reminder's Later | the backup reminder |
 | `totals` | facts and problems, answered and right | every answer | Progress stats, Century, Fact Machine |
 | `settings` | lock, goal, flash card choices | Settings, flash setup | everywhere |
 
@@ -25,13 +27,27 @@ Days are **day keys** like `2026-12-24`, made by [[dstr]] in the phone's own tim
 
 ## Loading and saving
 
-On start-up, the saved text is read and laid over a fresh record ([[core/0210-saved-data.js]]), so a save from an older version gets defaults for anything it lacks, even settings added later. If the saved text can't be read at all, the app starts fresh rather than not opening.
+On start-up, the saved text is read and laid over a fresh record ([[core/0210-saved-data.js]]), so a save from an older version gets defaults for anything it lacks, even settings added later. If the saved text can't be read at all, the app keeps a copy of it under `7thMathPrep.v1.broken`, says so with a toast, and starts fresh rather than not opening.
 
-**When it saves:** after every lesson answer, at the end of every fact session, and on every settings change. A fact session left halfway is the one gap (see [[flash-cards|Flash cards]]).
+**When it saves:** after every answer, facts and lessons alike, on every settings change, and whenever the app goes into the background. The only time it doesn't is just before a reload with other progress (an import or a reset), when `noSave` stops the old record being written back over the new one.
 
 ## The streak
 
-The **daily goal** is a number of math facts (20 unless changed in Settings). When a fact session ends and today's facts have reached it, [[bumpStreak]] adds a day: one more than yesterday's streak, or a new streak of 1 if yesterday was missed. The header and home screen show [[streakNow]], which counts a streak as alive only if the goal was met today or yesterday.
+The **daily goal** is a number of math facts (20 unless changed in Settings) **or** half that many lesson problems. After every answer, [[bumpStreak]] checks whether the day has reached it; the first time it has, the day is added: one more than the day before's streak, or a new streak of 1 if the day before was missed. The header and home screen show [[streakNow]], which counts a streak as alive only if the goal was met today or yesterday.
+
+```try
+id: goal
+title: What meets the daily goal
+kind: rules
+show: goalProblems, goalMet, goalPct
+inputs: Goal 20 = 20 | Goal 10 = 10 | Goal 50 = 50
+ideas: Make lesson problems count the same as facts: change `Math.ceil(S.settings.goal / 2)` to `S.settings.goal` | Require both: in goalMet, change the "or" (the two bars) to `&&`
+---
+S = { settings: { goal: input } };
+const days = [{ facts: 25, problems: 0 }, { facts: 8, problems: 6 }, { facts: 0, problems: 12 }, { facts: 15, problems: 9 }, { facts: 0, problems: 0 }];
+self.table(days.map(d => [d.facts, d.problems, goalPct(d).toFixed(0) + '%', goalMet(d) ? '✓ met' : '']), ['Facts', 'Lesson problems', 'Bar on home', 'Goal']);
+print(`Goal: ${input} facts, or ${goalProblems()} lesson problems.`);
+```
 
 ```try
 id: streak
@@ -48,7 +64,7 @@ const rows = [0, 1, 2, 5].map(n => {
 self.table(rows, ['Goal last met', 'Saved count', 'Streak shown']);
 ```
 
-Lesson work doesn't count toward the goal, only math facts; neither do the bonus drills. See [Optimizations & corrections](#/issues).
+Bonus-drill answers count as facts toward the goal. A session that runs past midnight counts on the day it started.
 
 ## Achievements
 

@@ -40,7 +40,7 @@ A missed fact (box 1) is 25 times as likely as a mastered one, and about twice a
 - **Right but slow**: no higher, but at least box 1. Knowing it slowly isn't knowing it by heart yet.
 - **Wrong**: back to box 1.
 
-It also adds to the all-time totals and today's record, which the daily goal reads.
+It also adds to the all-time totals and to the day's record, which the daily goal reads. The day is `dk`: a fact session passes the day it started on, so a session that runs past midnight counts on one day instead of being split across two.
 
 @@ tableState
 **`tableState(n)`**: a times table's record (learned, practised, mastered), created the first time. **`mastered()`** counts the mastered tables. **`gridStrong()`** counts the multiplication facts in box 4 or 5, out of 169.

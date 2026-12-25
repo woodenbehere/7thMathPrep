@@ -57,4 +57,4 @@ self.table(cases.map(([k, c]) => [k, c, lin(k, c)]), ['k', 'c', 'lin(k, c)']);
 - **Search** (⌕ at the top) finds files, functions, chapters and any word in the explanations or the code.
 - **The index** in the appendices lists every function and value the app defines, A to Z.
 - **What's explained so far** shows how much of each file has an explanation, and which ones need review.
-- **Optimizations & corrections** lists problems and ideas found while writing this book, and some found by the build. None of them have been fixed yet: they're waiting for a decision.
+- **Optimizations & corrections** lists problems and ideas found while writing this book, and some found by the build. The first fifteen found have been fixed (version 4); new findings go there.

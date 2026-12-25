@@ -10,7 +10,7 @@ summary: Perfect squares, fraction/decimal/percent conversions, and integer sign
 
 - **Perfect Squares**: `n²` for `n` from 0 to 15.
 - **Fractions · Decimals · Percents**: one of the fractions as a percent, the fraction as a decimal, the percent as a decimal, or the decimal as a percent. The keypad gets a "." key. Questions with a stacked fraction are long as HTML, so the card shows them in its smaller, wrapping style.
-- **Integer Sign Rules**: `a + b`, `a − b`, `a × b` or `a·b ÷ b` with `a` and `b` from −12 to 12 (negatives in brackets). The keypad gets a "−" key. A 0 is swapped for −5 or 4, so those two numbers come up a little more often than the rest.
+- **Integer Sign Rules**: `a + b`, `a − b`, `a × b` or `a·b ÷ b` with `a` and `b` from −12 to 12 (negatives in brackets). The keypad gets a "−" key. Both numbers come from [[RN]], so neither is ever 0 and every other number is equally likely.
 
 @@ "V.drill = () => {"
-**`V.drill`**: 20 cards from the drill's generator, and the best score kept. Drill cards have no fact key, so they're not recorded in the fact engine, and they don't count toward the daily goal; see [Optimizations & corrections](#/issues).
+**`V.drill`**: 20 cards from the drill's generator, and the best score kept. Drill cards have no fact key, so they're not recorded in the fact engine or the all-time fact total, but each answer counts toward the day's goal.

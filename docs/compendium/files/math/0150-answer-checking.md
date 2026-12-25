@@ -24,7 +24,4 @@ Anything else (`3/`, `1.2.3`, `--4`) returns `null`, which the lesson screen ans
 - **Not simplified**: 6/8 for 3/4 is accepted, with a note: "Correct! Simplified, that's ¾."
 
 @@ MathGen
-**`MathGen`** gathers the lessons and the helpers the screens use, under one name. [[core/0200-setup.js]] calls it `G`.
-
-@@ "if (typeof module"
-Lets Node load the lesson code for testing (`module` only exists there). In the browser nothing happens. See [Optimizations & corrections](#/issues).
+**`MathGen`** gathers the lessons and the helpers the screens use (`check`, `show`, `fh`, `n2s`, `R`, `pick`, `shuffle`), under one name. [[core/0200-setup.js]] calls it `G`.

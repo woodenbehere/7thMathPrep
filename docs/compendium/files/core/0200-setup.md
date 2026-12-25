@@ -6,7 +6,7 @@ summary: The lesson library as G, the storage key, and helpers for finding eleme
 **`G`** is the lesson library, [[MathGen]], under a short name. The screens call `G.check`, `G.show`, `G.shuffle` and friends.
 
 @@ KEY
-**`KEY`**: the name the progress is saved under in the browser's storage, `7thMathPrep.v1`. The `v1` leaves room for a future, differently shaped record.
+**`KEY`**: the name the progress is saved under in the browser's storage, `7thMathPrep.v1`. The `v1` leaves room for a future, differently shaped record. **`APP_VERSION`** is the app's version number: the build puts in the number from `VERSION` in [[sw.js]], and the footer shows it.
 
 @@ $
 **`$(s)`**: the first element matching a CSS selector, `$('#fq')`.

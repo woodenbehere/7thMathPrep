@@ -29,6 +29,4 @@ function check(p, input) {
   return { ok, note };
 }
 
-const MathGen = { UNITS, LESSONS, check, show, fh, n2s, R, pick, shuffle, gcd, F, fa };
-/* global module -- lets Node load this file for tests; in the browser module is undefined */
-if (typeof module !== 'undefined') module.exports = MathGen;
+const MathGen = { UNITS, LESSONS, check, show, fh, n2s, R, pick, shuffle };

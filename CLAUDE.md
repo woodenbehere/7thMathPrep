@@ -13,7 +13,7 @@ The app's source is `src/` (see CODEMAP.md). `index.html` is built from it; **ne
    - New files get a new explanation file (and a place in `docs/compendium/book.json` if they're in a new folder); a removed function's block is removed.
    - Chapters and live examples (```try blocks) that describe changed behaviour are updated too; `node tools/try-check.js` runs them all. Examples that load the lessons send tables with `showTable` (the app's own `table` helper takes that name).
    - Fixed items come off `docs/compendium/issues.md`; new findings go on.
-   - Screenshots: `node tools/smoke.mjs --out=/tmp/smk`, `python3 tools/compendium-shots.py /tmp/smk`, then delete `compendium/img/390-dark-*.webp` (the app has one look, so they duplicate the light ones) and caption new shots in `docs/compendium/shots.json`.
+   - Screenshots: `node tools/smoke.mjs --out=/tmp/smk`, `python3 tools/compendium-shots.py /tmp/smk`, and caption new shots in `docs/compendium/shots.json` (light and dark; the app has a dark palette).
    - `node tools/compendium.mjs` to rebuild; `--check` must pass (CI runs it).
 5. Add a section to `CHANGELOG.md`.
 6. Commit and push to `main`. CI runs the build check, the compendium check, lint, the smoke test and the live examples.

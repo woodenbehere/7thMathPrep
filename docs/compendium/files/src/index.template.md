@@ -5,7 +5,7 @@ summary: The head, the header, the main area, the tab bar and the toast. Everyth
 The whole page is this short, because every screen is drawn into `<main>` by the script. The build fills in the two markers.
 
 @@ ^
-**The head**: the phone-width viewport (`viewport-fit=cover` lets the page reach under a notch; the CSS adds safe-area padding back), the title and description, the navy theme colour for the browser bar, the settings that let iPhones and Android run it full screen from the home screen ("7thMath" under the icon), the manifest and the icons. `/*@@CSS@@*/` is where the build puts the joined stylesheet.
+**The head**: the phone-width viewport (`viewport-fit=cover` lets the page reach under a notch; the CSS adds safe-area padding back), the title and description, the theme colour for the browser bar (navy in light mode, the dark paper colour in dark mode), the settings that let iPhones and Android run it full screen from the home screen ("7thMath" under the icon), the manifest and the icons. `/*@@CSS@@*/` is where the build puts the joined stylesheet.
 
 @@ "<body>"
 **The body** has four fixed parts:

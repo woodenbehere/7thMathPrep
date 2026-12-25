@@ -26,11 +26,11 @@
   padding: 0 6px;
 }
 .fc.ok {
-  background: #e9f8ef;
+  background: var(--okbg);
   border-color: var(--green);
 }
 .fc.bad {
-  background: #fdecec;
+  background: var(--badbg);
   border-color: var(--red);
 }
 .fc .fb {
@@ -49,7 +49,7 @@
   padding: 4px;
 }
 .disp.ph {
-  color: #c5cad8;
+  color: var(--placeholder);
 }
 .kp {
   display: grid;
@@ -82,7 +82,7 @@
   box-shadow: 0 3px 0 #c4560b;
 }
 .kp button.fn {
-  background: #eef1f8;
+  background: var(--soft);
 }
 .kp button.blank {
   visibility: hidden;

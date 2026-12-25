@@ -21,4 +21,4 @@ summary: Messages that slide down one at a time, confetti, timers that stop when
 **`bar(pct, cls)`**: a progress bar's HTML, with the percentage kept between 0 and 100.
 
 @@ footer
-**`footer()`**: "Parden Web Apps · Email · Donate via Venmo", at the bottom of the main screens. The email opens with the subject "7thMathPrep".
+**`footer()`**: "Parden Web Apps · Email · Donate via Venmo · v4", at the bottom of the main screens. The email opens with the subject "7thMathPrep"; the version is [[APP_VERSION]], so it's easy to see whether a phone has the latest copy.

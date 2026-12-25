@@ -3,18 +3,20 @@ V.home = () => {
   header('<b>7th</b>MathPrep');
   const d = day(),
     g = S.settings.goal,
+    gp = goalProblems(),
     nl = nextLesson(),
     tm = mastered();
   const passedN = allLessons().filter(l => passed(l.id)).length,
     total = allLessons().length;
   $('main').innerHTML = `
+      ${backupDue() ? backupCard() : ''}
       ${S.name ? '' : `<div class="card"><b>Welcome! What's your name?</b><div class="row" style="margin-top:10px"><input class="txt" id="nm" placeholder="First name" maxlength="24"><button class="btn" data-act="setname">Save</button></div></div>`}
       <div class="card hero">
         <div class="muted">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</div>
         <h2 style="margin:4px 0 10px">Hi${S.name ? ' ' + esc(S.name) : ''}! 👋</h2>
-        <div class="row"><div class="grow"><b>Today's facts:</b> ${Math.min(d.facts, g)} / ${g}</div><span>🔥 ${streakNow()} day${streakNow() === 1 ? '' : 's'}</span></div>
-        <div style="margin-top:8px">${bar((d.facts / g) * 100, 'orange')}</div>
-        <button class="btn alt block" style="margin-top:14px" data-act="daily">${d.facts >= g ? '⚡ Keep practicing facts' : "⚡ Start today's facts"}</button>
+        <div class="row"><div class="grow"><b>Today's goal:</b> ${Math.min(d.facts, g)} / ${g} facts <span class="muted">or ${Math.min(d.problems, gp)} / ${gp} lesson problems</span></div><span>🔥 ${streakNow()} day${streakNow() === 1 ? '' : 's'}</span></div>
+        <div style="margin-top:8px">${bar(goalPct(d), 'orange')}</div>
+        <button class="btn alt block" style="margin-top:14px" data-act="daily">${goalMet(d) ? '⚡ Keep practicing facts' : "⚡ Start today's facts"}</button>
       </div>
       <h3>Up next</h3>
       ${

@@ -15,7 +15,7 @@ The chapter [[practice-checks-review|Practice, checks and review]] explains the 
 **A locked row** shows a toast: "🔒 Pass the lesson before this one first".
 
 @@ "V.lesson = () => {"
-**`V.lesson`**: the lesson's grade, unit and standard, then three tabs:
+**`V.lesson`**: notes the lesson's unit as the one worked in last (for Up next), then shows the lesson's grade, unit and standard and three tabs:
 
 - **Learn**: the lesson's `learn` HTML in a card, and **Practice →**.
 - **Practice**: what to expect (10 new problems, hints, a second try, the full solution), the best practice score, and **Start practice**.
@@ -28,9 +28,7 @@ The chapter [[practice-checks-review|Practice, checks and review]] explains the 
 **Starting practice or the check** runs [[runProblems]] with the lesson's own generator: 10 problems for practice, 5 for the check. At the end:
 
 - **Practice**: the best score of right-first-time answers is kept, and the card offers **Practice again** or **Take the check →**.
-- **Check**: the best score is kept, and 4 or more marks the lesson **passed** for good (a later lower score doesn't undo it). A pass gets confetti and **Next lesson →**, or **Back to unit** after a unit's last lesson; otherwise **Review lesson** and **Try again**.
-
-After the last lesson of a unit the card says "Unit complete! 🧩" even if, with the lock off, an earlier lesson in the unit isn't passed yet; see [Optimizations & corrections](#/issues).
+- **Check**: the best score is kept, and 4 or more marks the lesson **passed** for good (a later lower score doesn't undo it). A pass gets confetti and **Next lesson →**, or **Back to unit** after a unit's last lesson; otherwise **Review lesson** and **Try again**. The card says "Unit complete! 🧩" only when [[unitDone]] says every lesson in the unit is passed; after a unit's last lesson with earlier ones still open (possible with the lock off), it says "That was the last lesson in this unit.
 
 @@ "ACTS.lretry = d =>"
 **Practice again / Try again** start the same thing again.

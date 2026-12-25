@@ -2,7 +2,8 @@
 let FS = null;
 function runFacts(cfg) {
   const R = { right: 0, wrong: 0, n: 0, ms: [], missed: [], timeUp: false };
-  FS = { cur: null, t0: 0, busy: false, cfg, R };
+  // dk: the day the session started on, so a session that runs past midnight counts on one day
+  FS = { cur: null, t0: 0, busy: false, cfg, R, dk: dstr() };
   const flip = cfg.mode === 'flip';
   $('main').innerHTML = `
       <div class="topbar"><span id="rc"></span><span id="rt" class="timer"></span><span>✓ <span id="rr">0</span></span></div>
@@ -17,7 +18,8 @@ function runFacts(cfg) {
       const left = Math.max(0, Math.ceil((end - now()) / 1000));
       const el = $('#rt');
       if (el) el.textContent = '⏱ ' + left + 's';
-      if (left <= 0 && FS) {
+      // once the last card is answered the session is over, even if the clock runs out in the pause after it
+      if (left <= 0 && FS && !(cfg.total && R.n >= cfg.total)) {
         R.timeUp = true;
         finish();
       }
@@ -52,7 +54,15 @@ function runFacts(cfg) {
     const ms = now() - FS.t0;
     R.n++;
     R.ms.push(ms);
-    if (FS.cur.key) recordFact(FS.cur.key, ok, ms);
+    if (FS.cur.key) recordFact(FS.cur.key, ok, ms, FS.dk);
+    else {
+      // bonus-drill cards aren't tracked facts, but they still count toward the daily goal
+      const d = day(FS.dk);
+      d.facts++;
+      if (ok) d.right++;
+    }
+    bumpStreak(FS.dk);
+    save();
     if (cfg.onAnswer) cfg.onAnswer(FS.cur, ok);
     if (ok) {
       R.right++;
@@ -88,10 +98,7 @@ function runFacts(cfg) {
     KP.on = false;
     const r = FS.R;
     FS = null;
-    save();
-    bumpStreak();
-    checkAch();
-    save();
+    checkAch(); // also saves
     cfg.onEnd(r);
   }
   FS.score = score;

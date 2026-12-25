@@ -12,7 +12,7 @@ V.flashSetup = () => {
         <div class="row" style="margin-top:10px"><button class="btn ghost" data-act="fset" data-g="all">All</button><button class="btn ghost" data-act="fset" data-g="none">None</button></div></div>
       <div class="card"><b>Style</b><div class="chips" style="margin-top:8px">${chip('mode', 'type', '⌨️ Type the answer', f.mode === 'type')}${chip('mode', 'flip', '🔄 Flip & self-check', f.mode === 'flip')}</div></div>
       <div class="card"><b>Cards</b><div class="chips" style="margin-top:8px">${[10, 20, 40, 60].map(n => chip('count', n, n, f.count === n)).join('')}</div></div>
-      <button class="btn alt block" data-act="go" data-v="flash" ${f.ops.length && (f.nums.length || !f.ops.some(o => o === 'mul' || o === 'div')) ? '' : 'disabled'}>Start</button>`;
+      <button class="btn alt block" data-act="go" data-v="flash" ${factList(f.ops, f.nums).length ? '' : 'disabled'}>Start</button>`;
 };
 ACTS.fset = d => {
   const f = S.settings.flash;

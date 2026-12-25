@@ -8,5 +8,10 @@ function unlocked(id) {
   return passed(u.lessons[l.idx - 1].id);
 }
 const allLessons = () => UNITS.flatMap(u => u.lessons);
-const nextLesson = () => allLessons().find(l => !passed(l.id) && unlocked(l.id));
+const nextLesson = () => {
+  // first the unit worked in most recently, then the first open lesson anywhere
+  const u = UNITS.find(x => x.id === S.lastUnit),
+    here = u && u.lessons.find(l => !passed(l.id) && unlocked(l.id));
+  return here || allLessons().find(l => !passed(l.id) && unlocked(l.id));
+};
 const unitDone = u => u.lessons.every(l => passed(l.id));

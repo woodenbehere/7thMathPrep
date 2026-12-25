@@ -1,6 +1,6 @@
 # 7thMathPrep
 
-7th grade math practice for the phone, aligned to the Louisiana Student Standards for Mathematics: daily math facts with a streak, flash cards that bring back missed facts, Times Table Mastery (Learn, Practice, Master for 0–12), a Speed Round and bonus drills, 20 sixth-grade review lessons and 32 seventh-grade lessons (each with an explanation, practice with hints, and a 5-question check), a LEAP-style Mixed Review, progress and achievements. Progress stays on the device; it works offline and installs to the home screen.
+7th grade math practice for the phone, aligned to the Louisiana Student Standards for Mathematics: daily math facts with a streak, flash cards that bring back missed facts, Times Table Mastery (Learn, Practice, Master for 0–12), a Speed Round and bonus drills, 20 sixth-grade review lessons and 32 seventh-grade lessons (each with an explanation, practice with hints, and a 5-question check), a LEAP-style Mixed Review, progress and achievements. Progress stays on the device (with a backup reminder); it works offline, follows the phone's dark mode, and installs to the home screen.
 
 Use it: https://woodenbehere.github.io/7thmathprep/
 

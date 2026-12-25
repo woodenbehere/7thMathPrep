@@ -29,9 +29,9 @@ Used by lesson practice, lesson checks and the Mixed Review. The chapter [[pract
 - **Not a number**: a toast ("Type a number, like 12, −3.5, or 3/4"), and nothing else happens.
 - **Right**: counted as right first time if it was the first try, added to the totals and today's record, the card's border turns green, the choices are marked, and a green box shows "✅ Correct!" (or "Correct! Simplified, that's ¾." for an unsimplified fraction) and the worked solution.
 - **Wrong, first try, in practice**: a buzz, "❌ Not quite — try again." with the hint, and the answer line cleared (or the wrong choice marked red and deselected). The student gets a second go.
-- **Wrong otherwise** (second try, or any try in a check or review): the border turns red, the choices are marked (the right one green, the chosen one red), and a pale red box shows "❌ The answer is …" and the solution.
+- **Wrong otherwise** (second try, or any try in a check or review): the border turns red, the choices are marked (the right one green, the chosen one red), and a pale red box (`solbox bad`) shows "❌ The answer is …" and the solution.
 
-Every answer is saved at once.
+Then the daily goal is checked ([[bumpStreak]]), since lesson problems count toward it, and the answer is saved at once.
 
 @@ nextBtn
 **`nextBtn()`**: once a problem is answered, the buttons become one **Next →** (or **Finish** on the last) and the keypad goes away. Enter on a keyboard presses it.

@@ -52,8 +52,8 @@ const DRILLS = {
     d: 'Quick + − × ÷ with negatives',
     pad: { neg: true },
     gen: () => {
-      const a = G.R(-12, 12) || -5,
-        b = G.R(-12, 12) || 4,
+      const a = RN(-12, 12), // never 0, and every other number equally likely
+        b = RN(-12, 12),
         op = G.R(0, 3),
         P = x => (x < 0 ? `(${G.n2s(x)})` : G.n2s(x));
       if (op === 0) return { q: `${G.n2s(a)} + ${P(b)}`, ans: a + b };

@@ -26,6 +26,6 @@ function gridHTML() {
   }
   return (
     h +
-    `</div><div class="legend"><span style="--c:#eceef4">New</span><span style="--c:#f7a8a8">Needs work</span><span style="--c:#ffcf8a">Learning</span><span style="--c:#fde68a">Getting there</span><span style="--c:#a7e3bd">Strong</span><span style="--c:#2fa36b">Mastered</span></div>`
+    `</div><div class="legend"><span style="--c:var(--b0)">New</span><span style="--c:#f7a8a8">Needs work</span><span style="--c:#ffcf8a">Learning</span><span style="--c:#fde68a">Getting there</span><span style="--c:#a7e3bd">Strong</span><span style="--c:#2fa36b">Mastered</span></div>`
   );
 }

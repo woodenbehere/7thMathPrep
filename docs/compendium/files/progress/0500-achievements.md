@@ -27,4 +27,4 @@ summary: The 16 achievements, what earns each, and the check that awards them.
 Streak achievements read the **best** streak, so they're kept even after a run is broken.
 
 @@ checkAch
-**`checkAch()`**: runs every test not yet earned; each newly earned one gets today's date and a toast ("✖️ Achievement: Table Tamer"). Earned achievements are never taken away. It runs after every fact session, lesson practice, check and review, and saves. The inner `ACH.find(...)` looks up the entry the loop already has; it works, but it's a roundabout way to reach the same test.
+**`checkAch()`**: runs every test not yet earned; each newly earned one gets today's date and a toast ("✖️ Achievement: Table Tamer"). Earned achievements are never taken away. It runs after every fact session, lesson practice, check and review, and saves. The loop takes each entry apart as it goes (`[id, ic, t, , test]`, skipping the description), so it can call the test directly.

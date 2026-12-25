@@ -71,9 +71,9 @@ self.table(top.map(([k, n]) => [factQ(k).q, n, box(k)]), ['Fact', 'Times shown',
 | Table practice | 13 | – | one table, in random order, with hints |
 | Master test | 20 | 60 s | one table |
 | Speed Round | as many as possible | 60 s | all multiplication |
-| Bonus drills | 20 | – | squares, conversions, signs (not tracked) |
+| Bonus drills | 20 | – | squares, conversions, signs (not tracked as facts, but counted toward the day's goal) |
 
-Answers are recorded as they're given, but the session **saves only at the end**. If the app is closed halfway, that session's answers are lost; see [Optimizations & corrections](#/issues).
+Every answer is recorded **and saved** as it's given, and the daily goal is checked after each one, so leaving halfway loses nothing and a goal reached mid-session counts at once. A session also counts on the day it started, so one that runs past midnight isn't split across two days.
 
 ## Flash card setup
 

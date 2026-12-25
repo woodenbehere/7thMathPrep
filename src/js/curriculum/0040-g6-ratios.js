@@ -146,21 +146,21 @@ const g6r = [
       <div class="ex"><b>Example:</b> 5 ft = 5 × 12 = 60 in. &nbsp; 48 oz = 48 ÷ 16 = 3 lb.</div>`,
     gen() {
       const c = pick([
-        ['feet', 'inches', 12],
-        ['yards', 'feet', 3],
-        ['hours', 'minutes', 60],
-        ['pounds', 'ounces', 16],
-        ['gallons', 'quarts', 4],
-        ['meters', 'centimeters', 100],
-        ['kilograms', 'grams', 1000],
-        ['minutes', 'seconds', 60],
+        ['feet', 'inches', 12, 'foot'],
+        ['yards', 'feet', 3, 'yard'],
+        ['hours', 'minutes', 60, 'hour'],
+        ['pounds', 'ounces', 16, 'pound'],
+        ['gallons', 'quarts', 4, 'gallon'],
+        ['meters', 'centimeters', 100, 'meter'],
+        ['kilograms', 'grams', 1000, 'kilogram'],
+        ['minutes', 'seconds', 60, 'minute'],
       ]);
       const x = R(2, 15);
       if (R(0, 1))
         return num(
           `${x} ${c[0]} = how many ${c[1]}?`,
           x * c[2],
-          `1 ${c[0].replace(/s$/, '').replace('fee', 'foo')} = ${c[2]} ${c[1]}. Big → small: multiply.`,
+          `1 ${c[3]} = ${c[2]} ${c[1]}. Big → small: multiply.`,
           `${x} × ${c[2]} = ${x * c[2]} ${c[1]}`
         );
       return num(

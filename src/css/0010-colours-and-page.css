@@ -14,6 +14,22 @@
   --grid: rgba(29, 43, 79, 0.06);
   --shadow: 0 2px 0 rgba(29, 43, 79, 0.08), 0 6px 18px rgba(29, 43, 79, 0.06);
   --r: 16px;
+  /* surfaces and states, so the dark palette below can change them all at once */
+  --soft: #eef1f8;
+  --okbg: #e9f8ef;
+  --badbg: #fdecec;
+  --hintbg: #fffbe6;
+  --exbg: #eef7f6;
+  --rulebg: #fff3e8;
+  --rulefg: #c4560b;
+  --headbg: rgba(251, 250, 245, 0.92);
+  --tabbg: rgba(255, 255, 255, 0.96);
+  --placeholder: #c5cad8;
+  --btnbg: #1d2b4f;
+  --btnledge: #0e1630;
+  --hero2: #33467a;
+  --b0: #eceef4;
+  color-scheme: light dark;
   font-family:
     ui-rounded,
     'SF Pro Rounded',
@@ -22,6 +38,34 @@
     system-ui,
     -apple-system,
     sans-serif;
+}
+/* Dark: the same notebook at night — navy paper, light ink, the same orange */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e8ecf6;
+    --ink2: #a9b3cc;
+    --paper: #121a2e;
+    --card: #1b2540;
+    --line: #2c385a;
+    --green: #3fbf7f;
+    --red: #f0626a;
+    --grid: rgba(232, 236, 246, 0.05);
+    --shadow: 0 2px 0 rgba(0, 0, 0, 0.35), 0 6px 18px rgba(0, 0, 0, 0.25);
+    --soft: #25304f;
+    --okbg: #163a2a;
+    --badbg: #3d1d22;
+    --hintbg: #3a3215;
+    --exbg: #13343a;
+    --rulebg: #3a2614;
+    --rulefg: #ffb27a;
+    --headbg: rgba(18, 26, 46, 0.92);
+    --tabbg: rgba(22, 31, 54, 0.96);
+    --placeholder: #4a5677;
+    --btnbg: #3b5191;
+    --btnledge: #1c2747;
+    --hero2: #3a4d82;
+    --b0: #2a3555;
+  }
 }
 * {
   box-sizing: border-box;
@@ -44,7 +88,7 @@ header.top {
   position: sticky;
   top: 0;
   z-index: 5;
-  background: rgba(251, 250, 245, 0.92);
+  background: var(--headbg);
   backdrop-filter: blur(8px);
   border-bottom: 2px solid var(--line);
   padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
@@ -78,8 +122,8 @@ header.top h1 b {
 }
 .streak {
   font-weight: 800;
-  background: #fff3e8;
-  color: #c4560b;
+  background: var(--rulebg);
+  color: var(--rulefg);
   border-radius: 999px;
   padding: 5px 11px;
   font-size: 14px;

@@ -20,4 +20,4 @@ summary: Equivalent ratios, unit rates and the better buy, intro to percent, and
 - **"part is p% of what number?"**: the whole is picked first, the same way.
 
 @@ g6r / id: 'g6r4'
-**Converting Units** (6.RP.3d). A pair from a list (feet/inches 12, yards/feet 3, hours/minutes 60, pounds/ounces 16, gallons/quarts 4, meters/centimeters 100, kilograms/grams 1,000, minutes/seconds 60) and a number from 2 to 15. Half the time big → small (multiply), half small → big (divide, built from the answer). The hint turns the plural into the singular with two replacements, the second just for "feet" → "foot"; see [Optimizations & corrections](#/issues).
+**Converting Units** (6.RP.3d). A pair from a list (feet/inches 12, yards/feet 3, hours/minutes 60, pounds/ounces 16, gallons/quarts 4, meters/centimeters 100, kilograms/grams 1,000, minutes/seconds 60) and a number from 2 to 15. Half the time big → small (multiply), half small → big (divide, built from the answer). Each pair also carries the big unit's singular ("foot", "yard", …), for the hint: "1 foot = 12 inches".

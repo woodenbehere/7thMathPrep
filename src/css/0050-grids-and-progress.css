@@ -24,7 +24,7 @@
 }
 .ttile.m {
   border-color: var(--green);
-  background: #e9f8ef;
+  background: var(--okbg);
 }
 .mgrid {
   display: grid;
@@ -44,19 +44,24 @@
   color: var(--ink2);
 }
 .b0 {
-  background: #eceef4;
+  background: var(--b0);
+  color: var(--ink2);
 }
 .b1 {
   background: #f7a8a8;
+  color: #1d2b4f;
 }
 .b2 {
   background: #ffcf8a;
+  color: #1d2b4f;
 }
 .b3 {
   background: #fde68a;
+  color: #1d2b4f;
 }
 .b4 {
   background: #a7e3bd;
+  color: #1d2b4f;
 }
 .b5 {
   background: #2fa36b;

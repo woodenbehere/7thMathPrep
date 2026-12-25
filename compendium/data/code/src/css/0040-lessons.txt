@@ -5,14 +5,14 @@
   line-height: 1.55;
 }
 .rule {
-  background: #fff3e8;
+  background: var(--rulebg);
   border-left: 5px solid var(--accent);
   padding: 10px 12px;
   border-radius: 10px;
   font-weight: 800;
 }
 .ex {
-  background: #eef7f6;
+  background: var(--exbg);
   border-left: 5px solid var(--teal);
   padding: 10px 12px;
   border-radius: 10px;
@@ -46,7 +46,7 @@ table.dt {
   border-collapse: collapse;
   margin: 10px auto;
   font-size: 18px;
-  background: #fff;
+  background: var(--card);
 }
 table.dt th,
 table.dt td {
@@ -55,11 +55,11 @@ table.dt td {
   text-align: center;
 }
 table.dt th {
-  background: #eef1f8;
+  background: var(--soft);
 }
 .tabs {
   display: flex;
-  background: #eef1f8;
+  background: var(--soft);
   border-radius: 14px;
   padding: 4px;
   margin-bottom: 12px;
@@ -98,18 +98,18 @@ table.dt th {
 }
 .choice.sel {
   border-color: var(--ink);
-  background: #eef1f8;
+  background: var(--soft);
 }
 .choice.right {
   border-color: var(--green);
-  background: #e9f8ef;
+  background: var(--okbg);
 }
 .choice.wrong {
   border-color: var(--red);
-  background: #fdecec;
+  background: var(--badbg);
 }
 .hintbox {
-  background: #fffbe6;
+  background: var(--hintbg);
   border: 1px dashed var(--yellow);
   border-radius: 12px;
   padding: 10px 12px;
@@ -117,12 +117,15 @@ table.dt th {
   font-size: 16px;
 }
 .solbox {
-  background: #eef7f6;
+  background: var(--exbg);
   border-radius: 12px;
   padding: 10px 12px;
   margin-top: 10px;
   font-size: 16px;
   line-height: 1.6;
+}
+.solbox.bad {
+  background: var(--badbg);
 }
 .lesson-row {
   display: flex;
@@ -142,7 +145,7 @@ table.dt th {
   display: grid;
   place-items: center;
   font-weight: 900;
-  background: #eef1f8;
+  background: var(--soft);
   flex: none;
 }
 .lesson-row .st.pass {
@@ -150,7 +153,7 @@ table.dt th {
   color: #fff;
 }
 .lesson-row .st.lock {
-  background: #f1f1f1;
+  background: var(--soft);
 }
 .lesson-row.locked {
   opacity: 0.55;
@@ -160,6 +163,6 @@ table.dt th {
   font-weight: 800;
   padding: 3px 8px;
   border-radius: 99px;
-  background: #eef1f8;
+  background: var(--soft);
   color: var(--ink2);
 }

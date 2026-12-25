@@ -8,7 +8,7 @@ Every answer in the app is typed here, never in a text box, so the phone's own k
 **`KP`**: the keypad's state: what's typed so far (`val`), whether it's taking keys (`on`), and what to do on Enter (`cb`). There's only ever one keypad on screen. **`dispHTML()`** is the answer line with its grey "?".
 
 @@ padHTML
-**`padHTML(o)`**: the keys, four across: 1 2 3 ⌫ / 4 5 6 − / 7 8 9 . / slash 0 Enter. The −, . and / keys only appear when asked for (`neg`, `dot`, `slash`); otherwise an invisible blank button keeps the grid the same shape. Flash cards use the plain pad; lessons use all three extras.
+**`padHTML(o)`**: the keys, four across: 1 2 3 ⌫ / 4 5 6 − / 7 8 9 . / slash 0 Enter. The −, . and / keys only appear when asked for (`neg`, `dot`, `slash`); otherwise an invisible blank button keeps the grid the same shape (and is hidden from screen readers). Keys whose symbol a screen reader can't say well get a spoken name: ⌫ is "Delete", − "Minus", . "Decimal point", / "Fraction bar". Flash cards use the plain pad; lessons use all three extras.
 
 @@ kpStart
 **`kpStart(cb)`**: clears the line and starts taking keys. **`kpShow()`** puts the typed text (or "?") on the answer line.

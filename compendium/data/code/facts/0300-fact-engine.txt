@@ -30,7 +30,7 @@ function pickFact(list, last) {
   }
   return list[0];
 }
-function recordFact(k, ok, ms) {
+function recordFact(k, ok, ms, dk = dstr()) {
   const r = S.facts[k] || (S.facts[k] = { b: 0, n: 0, r: 0 });
   r.n++;
   if (ok) {
@@ -39,7 +39,7 @@ function recordFact(k, ok, ms) {
   } else r.b = 1;
   S.totals.facts++;
   if (ok) S.totals.factsRight++;
-  const d = day();
+  const d = day(dk);
   d.facts++;
   if (ok) d.right++;
 }

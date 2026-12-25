@@ -35,6 +35,10 @@ V.lesson = () => {
     s = LS(l.id),
     u = UNITS.find(x => x.id === l.unit);
   header(l.t);
+  if (S.lastUnit !== l.unit) {
+    S.lastUnit = l.unit; // for Up next on the home screen
+    save();
+  }
   const tabs = `<div class="tabs">${[
     ['learn', '📖 Learn'],
     ['practice', '✏️ Practice'],
@@ -83,7 +87,7 @@ ACTS.lstart = d => {
         const u = UNITS.find(x => x.id === l.unit),
           nx = u.lessons[l.idx + 1];
         $('main').innerHTML =
-          `<div class="card center"><div style="font-size:46px">${ok ? '🎉' : '💪'}</div><h2>${ok ? 'Lesson passed!' : 'Not yet'}</h2><div class="big-num">${r.right} / 5</div><div class="muted">${ok ? (nx ? 'Next lesson unlocked.' : 'Unit complete! 🧩') : 'Review the lesson and practice, then try again. You need 4 of 5.'}</div></div>
+          `<div class="card center"><div style="font-size:46px">${ok ? '🎉' : '💪'}</div><h2>${ok ? 'Lesson passed!' : 'Not yet'}</h2><div class="big-num">${r.right} / 5</div><div class="muted">${ok ? (unitDone(u) ? 'Unit complete! 🧩' : nx ? 'Next lesson unlocked.' : 'That was the last lesson in this unit.') : 'Review the lesson and practice, then try again. You need 4 of 5.'}</div></div>
             <div class="row">${ok ? (nx ? `<button class="btn alt grow" data-act="go" data-v="lesson" data-id="${nx.id}">Next lesson →</button>` : `<button class="btn alt grow" data-act="go" data-v="unit" data-id="${u.id}">Back to unit</button>`) : `<button class="btn ghost grow" data-act="ltab" data-t="learn">Review lesson</button><button class="btn alt grow" data-act="lretry" data-m="check">Try again</button>`}</div>`;
         if (ok) confetti();
       }

@@ -14,7 +14,7 @@ node tools/build.mjs --check  exit with an error if index.html isn't up to date
 
 ## The version
 
-The version lives in one place: `VERSION = "7thmathprep-v3"` in [[sw.js]]. It's also the name of the offline cache, so raising it is what makes installed copies fetch the new app. `node tools/version.mjs` raises it and rebuilds.
+The version lives in one place: `VERSION = "7thmathprep-v4"` in [[sw.js]]. It's also the name of the offline cache, and the build copies it into the footer ("v4"). `node tools/version.mjs` raises it and rebuilds.
 
 ## The checks
 

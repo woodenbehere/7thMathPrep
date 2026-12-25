@@ -24,8 +24,8 @@ const ACH = [
   ['rev90', '📝', 'Test Ready', 'Score 90%+ on a Mixed Review', () => S.reviews.some(r => r.pct >= 90)],
 ];
 function checkAch() {
-  ACH.forEach(([id, ic, t]) => {
-    if (!S.ach[id] && ACH.find(a => a[0] === id)[4]()) {
+  ACH.forEach(([id, ic, t, , test]) => {
+    if (!S.ach[id] && test()) {
       S.ach[id] = dstr();
       toast(`${ic} Achievement: ${t}`);
     }

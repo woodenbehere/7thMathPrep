@@ -2,9 +2,10 @@
 let KP = { val: '', on: false, cb: null };
 const dispHTML = () => `<div class="disp ph" id="kpd">?</div>`;
 function padHTML(o = {}) {
+  const names = { back: 'Delete', '−': 'Minus', '.': 'Decimal point', '/': 'Fraction bar', enter: 'Enter' };
   const k = (v, c = '') =>
-      `<button data-act="kp" data-k="${v}" class="${c}">${v === 'back' ? '⌫' : v === 'enter' ? '✓ Enter' : v}</button>`,
-    blank = '<button class="blank" tabindex="-1"></button>';
+      `<button data-act="kp" data-k="${v}" class="${c}"${names[v] ? ` aria-label="${names[v]}"` : ''}>${v === 'back' ? '⌫' : v === 'enter' ? '✓ Enter' : v}</button>`,
+    blank = '<button class="blank" tabindex="-1" aria-hidden="true"></button>';
   return `<div class="kp">${k(1)}${k(2)}${k(3)}${k('back', 'fn')}${k(4)}${k(5)}${k(6)}${o.neg ? k('−', 'fn') : blank}${k(7)}${k(8)}${k(9)}${o.dot ? k('.', 'fn') : blank}${o.slash ? k('/', 'fn') : blank}${k(0)}${k('enter', 'go')}</div>`;
 }
 function kpStart(cb) {

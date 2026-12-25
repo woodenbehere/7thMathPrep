@@ -2,7 +2,7 @@
 title: The 6th grade review
 summary: Five units and 20 lessons that review 6th grade before 7th grade builds on it.
 ---
-7th grade math leans hard on 6th: dividing fractions, ratios, one-step equations, area, mean and median. So the first five units review them. They come first in every list, and the home screen's "Up next" works through them before the 7th grade units.
+7th grade math leans hard on 6th: dividing fractions, ratios, one-step equations, area, mean and median. So the first five units review them. They come first in every list. The home screen's "Up next" follows the unit the student opened last, so a class can start in a 7th grade unit and still be pointed at its next lesson.
 
 !shot 390-light-13-sample-lessons | The Lessons tab, 6th grade review first
 

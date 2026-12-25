@@ -86,9 +86,10 @@ function submitP(v) {
     mark();
     $('#pcard').style.borderColor = 'var(--red)';
     $('#pfb').innerHTML =
-      `<div class="solbox" style="background:#fdecec"><b>❌ The answer is ${G.show(p.a)}</b><div style="margin-top:4px">${p.sol}</div></div>`;
+      `<div class="solbox bad"><b>❌ The answer is ${G.show(p.a)}</b><div style="margin-top:4px">${p.sol}</div></div>`;
     nextBtn();
   }
+  bumpStreak(); // lesson problems count toward the daily goal too
   save();
 }
 function nextBtn() {

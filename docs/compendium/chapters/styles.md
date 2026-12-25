@@ -1,6 +1,6 @@
 ---
 title: The look
-summary: Graph paper, navy ink and an orange accent; one look for light and dark; built for phones from folded to unfolded.
+summary: Graph paper, navy ink and an orange accent, with a night version for dark mode; built for phones from folded to unfolded.
 ---
 The app looks like a math notebook: navy ink on off-white **graph paper**, white cards, and orange for the one thing to tap next.
 
@@ -19,7 +19,9 @@ The palette is a set of custom properties in [[src/css/0010-colours-and-page.css
 
 The **graph paper** is two repeating 1-pixel gradients on the page background, every 22 px.
 
-There's **one look**: the app doesn't change in a phone's dark mode. See [Optimizations & corrections](#/issues).
+**Dark mode**: when the phone is set to dark, a second palette takes over: navy paper with a faint grid, lighter navy cards, light ink, and deep versions of the green, red, gold and teal boxes. Every rule uses the named colours, so the whole app changes at once. The multiplication grid's pastel box colours stay the same in both, with navy numbers.
+
+!shot 390-dark-11-sample-home | Home in dark mode
 
 ## Shapes that teach
 

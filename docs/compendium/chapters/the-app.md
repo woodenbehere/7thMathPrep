@@ -10,7 +10,7 @@ summary: The app as a student sees it: daily facts, flash cards, times tables, 5
 
 | Tab | What's there |
 |---|---|
-| 🏠 **Home** | The greeting, **today's facts** against the daily goal (20 by default), the 🔥 streak, the next lesson to do, and shortcuts |
+| 🏠 **Home** | The greeting, **today's goal** (20 facts, or 10 lesson problems, by default), the 🔥 streak, the next lesson to do, and shortcuts |
 | 🃏 **Facts** | Flash cards for + − × ÷ from 0 to 12, Times Table Mastery, the 60-second Speed Round, three bonus drills, and the 13 × 13 multiplication grid |
 | 📚 **Lessons** | 20 sixth-grade review lessons in 5 units and 32 seventh-grade lessons in 6 units, plus Mixed Review |
 | 📊 **Progress** | Stats, the last seven days, each unit, the grid and the 16 achievements |
@@ -18,7 +18,7 @@ summary: The app as a student sees it: daily facts, flash cards, times tables, 5
 
 ## A day with the app
 
-1. **Daily facts**: 20 cards, mostly × and ÷. Meeting the goal adds a day to the streak. See [[flash-cards|Flash cards]].
+1. **Daily facts**: 20 cards, mostly × and ÷. Meeting the goal (or doing 10 lesson problems instead) adds a day to the streak. See [[flash-cards|Flash cards]].
 2. **A times table**: Learn it, Practice it (12 of 13), Master it (18 of 20 in 60 seconds). See [[multiplication-practice|Multiplication practice]].
 3. **A lesson**: read the Learn tab, do 10 practice problems with hints and second tries, then pass a 5-question check (4 right) to unlock the next lesson. Every problem is new each time. See [[generating-questions|How questions are generated]] and [[practice-checks-review|Practice, checks and review]].
 4. **Mixed Review** before a test: 15 questions from every lesson passed.

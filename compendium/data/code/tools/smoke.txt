@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import { createRequire } from 'node:module';
-import { ROOT } from './build.mjs';
+import { ROOT, version } from './build.mjs';
 
 const require = createRequire(import.meta.url);
 let pw;
@@ -154,6 +154,10 @@ for (const width of [344, 390, 884])
       if (!(await pg.evaluate(() => S.name === 'Avery'))) throw new Error('name not saved');
     });
     await shot('1-home', true);
+    await step('footer shows the version', async () => {
+      const t = await pg.textContent('footer.pwa');
+      if (!t.includes('v' + version())) throw new Error(`footer says "${t}", expected v${version()}`);
+    });
 
     /* ---- 7thMathPrep walk-through ---- */
     const answer = () =>
@@ -227,7 +231,10 @@ for (const width of [344, 390, 884])
       await shot('10-settings', true);
     });
     await step('a well-used copy (made-up sample progress)', async () => {
-      await pg.evaluate(sample => localStorage.setItem('7thMathPrep.v1', JSON.stringify(sample)), SAMPLE());
+      await pg.evaluate(sample => {
+        noSave = true; // as Import does, so the reload doesn't save the old progress over the sample
+        localStorage.setItem('7thMathPrep.v1', JSON.stringify(sample));
+      }, SAMPLE());
       await pg.reload();
       await pg.waitForTimeout(300);
       await shot('11-sample-home', true);

@@ -47,4 +47,4 @@ const clearTimers = () => {
 const bar = (pct, cls = '') =>
   `<div class="bar ${cls}"><i style="width:${Math.max(0, Math.min(100, pct))}%"></i></div>`;
 const footer = () =>
-  `<footer class="pwa">Parden Web Apps · <a href="mailto:jdparden@gmail.com?subject=7thMathPrep">Email</a> · <a href="https://venmo.com/u/James-Parden" target="_blank" rel="noopener">Donate via Venmo</a></footer>`;
+  `<footer class="pwa">Parden Web Apps · <a href="mailto:jdparden@gmail.com?subject=7thMathPrep">Email</a> · <a href="https://venmo.com/u/James-Parden" target="_blank" rel="noopener">Donate via Venmo</a> · v${APP_VERSION}</footer>`;
