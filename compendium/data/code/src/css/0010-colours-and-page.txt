@@ -1,0 +1,123 @@
+/* Colours, fonts, graph-paper background, header and main column */
+:root {
+  --ink: #1d2b4f;
+  --ink2: #4a5a80;
+  --paper: #fbfaf5;
+  --card: #fff;
+  --line: #e3e6ee;
+  --accent: #ff7a1a;
+  --accent2: #ffb347;
+  --teal: #12a39a;
+  --green: #2fa36b;
+  --red: #e5484d;
+  --yellow: #f4c430;
+  --grid: rgba(29, 43, 79, 0.06);
+  --shadow: 0 2px 0 rgba(29, 43, 79, 0.08), 0 6px 18px rgba(29, 43, 79, 0.06);
+  --r: 16px;
+  font-family:
+    ui-rounded,
+    'SF Pro Rounded',
+    'Nunito',
+    'Segoe UI',
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html,
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+body {
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 22px 22px;
+  min-height: 100vh;
+  padding-bottom: calc(76px + env(safe-area-inset-bottom));
+}
+header.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(251, 250, 245, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--line);
+  padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header.top h1 {
+  font-size: 19px;
+  margin: 0;
+  flex: 1;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+header.top h1 b {
+  color: var(--accent);
+}
+.back {
+  border: 0;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  font-size: 18px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.streak {
+  font-weight: 800;
+  background: #fff3e8;
+  color: #c4560b;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 14px;
+}
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+h2 {
+  font-size: 22px;
+  margin: 6px 0 12px;
+  letter-spacing: -0.4px;
+}
+h3 {
+  font-size: 16px;
+  margin: 18px 0 8px;
+  color: var(--ink2);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.card {
+  background: var(--card);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+}
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.grow {
+  flex: 1;
+}
+.muted {
+  color: var(--ink2);
+  font-size: 14px;
+}

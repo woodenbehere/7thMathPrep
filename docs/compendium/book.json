@@ -1,0 +1,25 @@
+{
+ "parts": [
+  {"id": "start", "title": "Start here", "icon": "📖", "blurb": "What the app does, how the code is laid out, how it's built, and the JavaScript it uses.",
+   "items": [{"chapter": "welcome"}, {"chapter": "the-app"}, {"chapter": "code-layout"}, {"chapter": "build-and-tools"}, {"chapter": "javascript-primer"}, {"folder": "project"}]},
+  {"id": "foundations", "title": "Foundations", "icon": "🧱", "blurb": "Setup, moving between screens, toasts and timers, and the number keypad.",
+   "items": [{"chapter": "screens-and-taps"}, {"folder": "core"}, {"folder": "ui"}]},
+  {"id": "facts", "title": "Math facts", "icon": "✖️", "blurb": "Flash cards that bring missed facts back, and multiplication practice from Learn to Master.",
+   "items": [{"chapter": "flash-cards"}, {"chapter": "multiplication-practice"}, {"folder": "facts"}]},
+  {"id": "lessons", "title": "Lessons", "icon": "📚", "blurb": "How questions are generated and checked, the 6th grade review, the 7th grade units, and the lesson screens.",
+   "items": [{"chapter": "generating-questions"}, {"chapter": "checking-answers"}, {"chapter": "sixth-grade-review"}, {"chapter": "seventh-grade-units"}, {"chapter": "practice-checks-review"}, {"folder": "math"}, {"folder": "curriculum"}, {"folder": "lessons"}]},
+  {"id": "progress", "title": "Progress", "icon": "⭐", "blurb": "How progress is kept: the saved record, the streak, unlocking, achievements and the screens that show it.",
+   "items": [{"chapter": "how-progress-is-kept"}, {"folder": "progress"}, {"folder": "home"}]},
+  {"id": "around", "title": "Around the app", "icon": "⚙️", "blurb": "Settings, backups, installing and working offline.",
+   "items": [{"chapter": "settings-backup-offline"}, {"folder": "app"}]},
+  {"id": "look", "title": "The look", "icon": "🎨", "blurb": "The graph-paper look, the colours, and every stylesheet.",
+   "items": [{"chapter": "styles"}, {"folder": "css"}]}
+ ],
+ "appendix": [
+  {"route": "examples", "title": "Live examples", "icon": "🧪"},
+  {"route": "issues", "title": "Optimizations & corrections", "icon": "🛠️"},
+  {"route": "index", "title": "Index of every function", "icon": "🔤"},
+  {"route": "gallery", "title": "Screenshot gallery", "icon": "🖼️"},
+  {"route": "status", "title": "What's explained so far", "icon": "✅"}
+ ]
+}

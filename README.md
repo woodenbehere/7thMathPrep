@@ -6,6 +6,8 @@ Use it: https://woodenbehere.github.io/7thmathprep/
 
 Parden Web Apps 2026
 
+**Code Compendium:** https://woodenbehere.github.io/7thmathprep/compendium/ explains every line of the code, with live examples you can edit and run (how questions are generated, how flash cards pick the next fact, how answers are checked). It installs as its own app (the app's icon with a CC seal).
+
 ## Working on the code
 
 The app is one page, `index.html`, but that file is **built** from the sources in `src/`. Edit `src/`, never `index.html`.
@@ -25,6 +27,8 @@ src/
   js/app/                  settings, backup, start-up
 tools/                     build, code map, version bump, smoke test
 CODEMAP.md                 every file and every function, with links (generated)
+compendium/                the Code Compendium app (built; its data is generated)
+docs/compendium/           the compendium's chapters and explanations (written by hand)
 ```
 
 The script files all run in one shared scope, in the order of their numbers, exactly as if they were one script. So a screen in `facts/` can call a helper in `ui/` with no imports. Numbers go up in tens, so a new file can slot in between two others.
@@ -50,6 +54,8 @@ Open the folder and accept the recommended extensions (Prettier and ESLint). The
 | `node tools/codemap.mjs` | Refresh CODEMAP.md and the linter's list of names |
 | `npx eslint src/js` | Lint: undefined names, duplicate keys and the like |
 | `node tools/smoke.mjs` | Open the app at 344, 390 and 884 px in light and dark and walk through it |
+| `node tools/compendium.mjs` | Build the Code Compendium (`--status`, `--check`, `--accept=<path>`) |
+| `node tools/try-check.js` | Run every live example in the compendium |
 
 Tools needed: Node 18+ and `npm i --no-save esbuild eslint prettier playwright-core acorn`, plus Chrome for the smoke test.
 

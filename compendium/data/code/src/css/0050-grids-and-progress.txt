@@ -1,0 +1,136 @@
+/* Times-table tiles, the multiplication grid, stats and achievements */
+.tgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  gap: 10px;
+}
+.ttile {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 6px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.ttile .n {
+  font-size: 28px;
+  font-weight: 900;
+}
+.ttile .dots {
+  margin-top: 4px;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+.ttile.m {
+  border-color: var(--green);
+  background: #e9f8ef;
+}
+.mgrid {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: 2px;
+  font-size: 10px;
+  font-weight: 800;
+}
+.mgrid div {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+}
+.mgrid .h {
+  background: none;
+  color: var(--ink2);
+}
+.b0 {
+  background: #eceef4;
+}
+.b1 {
+  background: #f7a8a8;
+}
+.b2 {
+  background: #ffcf8a;
+}
+.b3 {
+  background: #fde68a;
+}
+.b4 {
+  background: #a7e3bd;
+}
+.b5 {
+  background: #2fa36b;
+  color: #fff;
+}
+.legend {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  margin-top: 8px;
+  color: var(--ink2);
+}
+.legend span::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 4px;
+  vertical-align: -2px;
+  background: var(--c);
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.stat {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+}
+.stat b {
+  display: block;
+  font-size: 26px;
+}
+.stat span {
+  font-size: 13px;
+  color: var(--ink2);
+}
+.ach {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+.ach div {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+.ach div.off {
+  opacity: 0.38;
+  filter: grayscale(1);
+}
+.ach i {
+  display: block;
+  font-size: 30px;
+  font-style: normal;
+}
+.ach b {
+  display: block;
+  font-size: 14px;
+}
+.tlist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 16px;
+  font-size: 22px;
+  font-weight: 800;
+  margin: 12px 0;
+}
