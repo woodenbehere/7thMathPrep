@@ -1,9 +1,12 @@
 // 7thMathPrep service worker: works offline after the first visit.
 // VERSION is the one place the version lives; bump it with  node tools/version.mjs
-const VERSION = "7thmathprep-v4";
+const VERSION = "7thmathprep-v5";
+/* All the Parden Web Apps share one address (woodenbehere.github.io), so they share one set of caches:
+   clear only this app's own old caches, never another app's (or a compendium's). */
+const OWN_CACHE = k => k.startsWith('7thmathprep-v');
 const ASSETS = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => OWN_CACHE(k) && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   // The Code Compendium next door (compendium/) has its own service worker: leave its requests alone.

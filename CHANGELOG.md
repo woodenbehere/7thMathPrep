@@ -1,5 +1,9 @@
 # Changelog
 
+## v5 — 2026-12-27
+
+- An update to this app no longer clears the other Parden apps' offline copies. All the apps share one address (woodenbehere.github.io) and so one set of caches; the service worker now clears only this app's own old caches.
+
 ## v4 — 2026-12-25
 Fixed all fifteen findings from the compendium's first review:
 - **Nothing is lost mid-session**: every fact answer is saved as it's given, and the app also saves when it goes into the background.
